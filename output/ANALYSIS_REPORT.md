@@ -1,0 +1,449 @@
+# 글로벌번장 비정형 키워드 분석 리포트
+
+- 총 분석 쿼리: 84027
+- 규칙 분류 완료: 19138
+- LOW 확신 (수동 검토): 64889
+
+## 카테고리별 집계
+
+### CAT-01 (6231건)
+- `%■ X 보넥도 성호 이니셜 가죽 키링 | 브랜드 중고거래 플랫폼, 번개장터`
+- `&team polaroid signed`
+- `&team 싸인 폴라로이드`
+- `(10개일괄) 프세카 시라안 시라이시 안 해바라기 마치 거리 캔뱃지`
+- `(G)I-DLE(アイドゥル) コレクトブック トレカ ノーブランド`
+- `(buy) TWS youngjae sign polaroid sign polaroi`
+- `(가격제시) 문스독 다자이 츄야 아크릴스탠드 캔뱃지`
+- `(마지막할인)아이유 포카 판매합니다.`
+- `(미개봉) 지드래곤 미공포 포토카드 엽서 세트`
+- `(성)생활 폐기물 배출 신고 포카 미블 미스터블루 성비단 백야 빅슬릭`
+- `(성)생활 폐기물 배출 신고 포카 미블미스터블루 성비단 백야 빅슬릭`
+- `(성)생활 폐기물 배출신고 포카 드볼`
+- `(여자)아이들 단체 포카`
+- `(풀셋15장+11장) 아이유 엘리트 교복 포토카드 포카`
+- `1.5배)아이브 도무송 프리쿠라 비공굿 포카포토카드가을유진`
+- `1.5배)아이브 도무송 프리쿠라 비공굿 포카포토카드가을유진레이원영리즈이서`
+- `10cm 인형옷 및 포카홀더`
+- `1108 스키즈 퍼포먼스 사전녹화 포카 양도`
+- `127 2025 시그 재현 폴라`
+- `127 md`
+- `127 엽서`
+- `19.99 키링`
+- `2021 smtown 포카`
+- `2022 smtown 슴콘 AR포카`
+- `2023 fanmeeting Sweater md`
+- `2023 한화생명 킹겐 포카`
+- `2023년 겨울 팬미팅 스웨터 MD 포토카드`
+- `2024 가요대전 뉴진스 역조공 키링`
+- `2024 가요대제전 공방 포카`
+- `2024 시그 포카팩 카리나`
+- `2024 여름축제 스퀘어 캔뱃지`
+- `2024 탱갤 태연 생카 미공포`
+- `2025 Carat Land carrot zone poca Buncheol`
+- `2NE1 박봄포카`
+- `2YON님 쿠션키링 구함!!`
+- `2nd muster pc BTS`
+- `2pm junho poca`
+- `2차 스티커•쿠션키링 통판`
+- `30 솔콘 4만 포카`
+- `37 포카`
+- `3공 바인더 A4`
+- `514 포카`
+- `<명탐정 코난: 시한장치의 마천루> 엽서북 단품 [출처] CGV에서 극장판 '명탐`
+- `A5 바인더`
+- `A5 바인더 타오바오`
+- `A6 바인더`
+- `AESPA - #WHIPLASH_MOOD OFFICIAL MD BAG SET`
+- `AESPA BETTER THINGS MD`
+- `AESPA SAVAGE 포카 양도`
+- `AESPA 포카 양도`
+- ... 외 5096건
+
+### CAT-02 (9751건)
+- `투 하트 프로미스나인`
+- `"투바투 흠냐링 쿠션`
+- `# 6 오르골  방탄오르골`
+- `'엑소 '랜봉'`
+- `(미개봉) BTS 지민 muse 뮤즈 문진`
+- `(미개봉) 세븐틴 비더썬 콘서트 굿즈 메세지포토`
+- `(일괄) 방탄`
+- `. Subkshop Go live`
+- `1.5배)아이브 도무송 프리쿠라 비공굿`
+- `10cm day6`
+- `10cm shinee`
+- `10cm 있지`
+- `10star bts`
+- `10만원 aespa`
+- `1108 skz Performance pre-recording photocard`
+- `1108 skz pre-recording`
+- `15th anniversary art book`
+- `17th anniversary sonny angel`
+- `1of1 Shinee`
+- `1차 정품 폭덩이 세븐틴 원우 미니틴 인형 마그넷`
+- `1차 정품 폭덩이 세븐틴 원우 미니틴 인형 마그넷 |`
+- `20 anniversary rika`
+- `20 anniversary rims`
+- `2000 archive stripe preppy`
+- `2000 archives glasses`
+- `2014 빅뱅 시즌그리팅`
+- `2015 bigbang world tour made in seoul`
+- `2018 everyday6 dvd`
+- `2018 샤이니`
+- `2019년 돈 day6`
+- `2022 샤이니 민호`
+- `2023 엑소 팬미팅 경수`
+- `2024 SBS가요대전 르세라핌`
+- `2024 ZEROBASEONE FAN-CON IN JAPAN CD PURCHASE`
+- `2024 aespa LIVE TOUR`
+- `2024 가요대전 뉴진스`
+- `2024 위버스콘 프로미스나인 백지헌 포토카드`
+- `2025  nmixx`
+- `2025 bts`
+- `2025 몬스타엑스`
+- `2025 몬스타엑스 시즌그리팅`
+- `20th Anniversary Ancient Mu from the Pokémon`
+- `24.36 Angsta Ensemble Stars 3rd anniversary b`
+- `4th Anniversary Heart acrylic Block`
+- `4th muster bts`
+- `4배) 방탄소년단 비공굿`
+- `7th anniversary seventeen`
+- `939 L archive bold`
+- `939 archive bold`
+- `9th Anniversary Fanmeeting iu`
+- ... 외 8084건
+
+### CAT-05 (698건)
+- `(일괄) 에이스테 팝업 토끼 아크릴 스탠드 이반 틸`
+- `)붕괴 스타레일 부어치킨 콜라보 팝업`
+- `10만원 특전 레진팝업`
+- `17 is right here 위버스 럭키드로우 양도 합니다`
+- `2023년 겨울 팬미팅 스웨터 포토카드`
+- `2025 현진 생카 특전 양도`
+- `4th muster jimin`
+- `5 fanmeeting stray kids`
+- `5th muster`
+- `Ateez 팬사인회`
+- `Ateez 팬사인회 수상자`
+- `BE Deluxe 럭드`
+- `Baekhyun fanmeeting`
+- `Bangtan 3rd muster`
+- `Bss 공방`
+- `Cheongseol Mini fanmeeting`
+- `Cheongseol Mini fanmeeting photocard`
+- `FANMEETING MAGIC SCHOOL`
+- `Fanmeet 5 o’clock`
+- `Gaeul 공방`
+- `Gidle 공방`
+- `HOP 팝업스토어 후드집업`
+- `Haechan 드림쇼3 앙콘 엠디`
+- `JISOO 팬미팅`
+- `JISOO 팬미팅 지수`
+- `Jimin 5th muster magic shop`
+- `Jimin muster`
+- `Jimin muster japan`
+- `Jimin muster zip`
+- `Jungkook muster`
+- `Jungkook muster 4th`
+- `Kim Jiwon Japan Fanmeeting Gorgeous Mirror`
+- `Lee junho fanmeet`
+- `Lee junho fanmeeting`
+- `Muster 2 jungkook photocard`
+- `Muster jimin`
+- `NCT NATION To The World 럭키드로우 포토카드`
+- `NCT 시온 Steady 애플뮤직 럭키드로우`
+- `Nct 슴콘`
+- `Ningning Drama broadcast photocard 닝닝 드라마 공방`
+- `Rm muster photocards`
+- `SF9 러브레이스 공방`
+- `SM콘서트 타임캡슐 양도`
+- `Seventeen  공방`
+- `Seventeen Home 공방`
+- `Seventeen This Man 공방`
+- `Seventeen home  공방`
+- `Sf9 공방`
+- `Sparkling Blue 공방`
+- `Stayc fanmeeting camera`
+- ... 외 536건
+
+### CAT-06 (766건)
+- `1) 원신 붕괴 스타레일 굿즈 양도 ( 지류, 스티커 )`
+- `1/1  초판 특전 포함) 지하군 20 21 22권 만화책 판매`
+- `2025 비투비 시그 영통`
+- `2025 캐랜 캐럿존 일괄양도`
+- `8만원 10만원 특전`
+- `ARTMS 콘서트 티켓 양도`
+- `Agust d ums pob`
+- `Astro pob`
+- `Ateez Yunho pob`
+- `Ateez pob`
+- `Ateez pob dear my muse`
+- `BOYNEXTDOOR WHY OFFICIAL POB WEVERSE`
+- `BT21 일괄양도`
+- `BT21 젤리캔디 일괄양도`
+- `Bangchan pob`
+- `Beyond the stage Apple Music pob`
+- `Black out  with pob`
+- `Black out album with pob`
+- `Boynexdoor 19.99 weverse pob`
+- `Bss teleparty pob musicplant`
+- `CGV 특전 원우`
+- `Enhypen  YouTube pob`
+- `Enhypen Jake YouTube pob`
+- `Enhypen Sunghoon pobs`
+- `Enhypen jungwon pob`
+- `Enhypen pob`
+- `Eunwoo entity pob`
+- `Gfriend pob`
+- `HLE 한화생명 멤버십 웰컴키트 전체 양도`
+- `Heeseung YouTube pob`
+- `Hle 양도`
+- `Hop nemo pob`
+- `Hop stray kids pob`
+- `I feel 아이들 양도해요`
+- `INDIGO POB`
+- `IZ*ONE アルバム 스테이씨 미개봉 앨범  양도`
+- `Iu pob`
+- `Jay chang pob`
+- `Jennie 양도`
+- `Jhope pob`
+- `Jimin muse pob`
+- `Jisung kms pob dreamscape`
+- `Jisung pob`
+- `Jyp shop Lee know pob`
+- `Karina drama pob`
+- `Karina pob`
+- `Karina pob cheris`
+- `Karina pob cherish`
+- `Karina pob kmstation`
+- `Lany 레이니 친필 사인 싸인 포토북(?) 양도`
+- ... 외 649건
+
+### CAT-07 (453건)
+- `#데뷔 못하면 죽는 병 걸림/데못죽`
+- `&team dear my muse`
+- `(105)Ping Golf Burgundy Windproof Momo Knit T`
+- `100% Clean Up`
+- `19.99 dear my muse`
+- `9 muses`
+- `Alex moncler`
+- `Alyx Moncler`
+- `Alyx moncler`
+- `Amuse chipmunk`
+- `Amuse loppy`
+- `Ateez dear my muse`
+- `Bangchan cle`
+- `Bangtan muse`
+- `Bicycle for adults`
+- `Calvin clein 45p`
+- `Calvin clein raf simons`
+- `Chanel Bambon Motorcycle B`
+- `Cle 2 stray kids`
+- `Clear concert bag`
+- `Clever Cupid`
+- `Dbsk circle`
+- `De-mot-jok, the clergyman's photocard`
+- `Dear My Muse Ateez`
+- `Dear my muse hina`
+- `Drain Cleaner Flexshaft Sewer`
+- `Drain Cleaner Flexshaft Sewer Rigid Clogged S`
+- `Haechan dear my muse`
+- `Haechan dearmymuse`
+- `Heritage86 Clemson`
+- `Hop dearmymuse`
+- `Jhope proof lucky draw`
+- `Jimin Muse`
+- `Jimin muse`
+- `Jimin muse Walmart`
+- `Jimin muse album`
+- `Jimin muse kaokaotalk`
+- `Jimin muse kaotalk`
+- `Jimin muse photocards`
+- `Jimin muse pop store`
+- `Jimin muse weverse`
+- `Jimin proof`
+- `Jin proof collector's edition`
+- `Jinx clear card Mingwa pop up`
+- `Jungkook proof`
+- `Jungkook proof set`
+- `Kiss of life dear my muse`
+- `Le locle`
+- `Le locle powermatic 80`
+- `Loona odd eye circle`
+- ... 외 290건
+
+### CAT-10 (15건)
+- `Fei Back Mofun`
+- `Fei er`
+- `Fei paper`
+- `T1 fei kae`
+- `T1 fei ke`
+- `T1 fei ke jacket`
+- `aviva jifei xue`
+- `chanel fei fei`
+- `fei 20th`
+- `fei denim Faker`
+- `fei fantasy`
+- `onsetti fei doll`
+- `t1 fei 2024 L`
+- `t1 paker 2024 L`
+- `teaming gaze`
+
+### CAT-11 (646건)
+- `(G)I-dle Weverse`
+- `(G)I-dle Weversec`
+- `(g)i-dle ktown4u`
+- `(여자)아이들 Weverse`
+- `5 star soundwave lucky draw`
+- `ALWAYS YOURS JAPAN BEST ALBUM Weverse`
+- `ALWAYS YOURS Weverse`
+- `ASTERUM : 134-1 HMV`
+- `ATEEZ - Soundwave`
+- `ATEEZ - THE WORLD EP.FIN : WILL - Soundwave`
+- `ATEEZ Zero Fever Epilogue Makestar 2.0`
+- `ATEEZ Zero Makestar`
+- `ATEEZ Zero Makestar mingi`
+- `ATEEZ Zero: Fever Epilogue Makestar 2.0`
+- `ATEEZ epilogue makestar`
+- `ATEEZ fanplee`
+- `Anton rizing epilogue soundwave`
+- `Ateez fanplee`
+- `Ateez makestar`
+- `Ateez makestar emoticon`
+- `Ateez makestar emotion`
+- `Ateez makestar goldem hour`
+- `Ateez makestar golden hour`
+- `Ateez makestar special`
+- `Ateez makestar unit`
+- `Ateez melon`
+- `Ateez soundwave`
+- `Ateez soundwave offline`
+- `Ateez soundwave outlaw`
+- `Ateez soundwave pop`
+- `Ateez tower records`
+- `BABYMONSTER makestar`
+- `BL 굿즈] 레진 코믹스 2023 흑묘력 캘린더 달력 후기 : 네이버 블로그`
+- `BOYNEXTDOOR Weverse`
+- `BOYNEXTDOOR Weverse Japan`
+- `BOYNEXTDOOR WeverseJapan`
+- `BOYNEXTDOOR weverse con`
+- `BOYNEXTDOOR weverse stikers`
+- `BTOB Ktown4u`
+- `BTOB soundwave`
+- `Baby monster weverse event`
+- `Babymonster weverse`
+- `Babymonster weverse event`
+- `Bang chan withdrama`
+- `Bangchan hmv hop`
+- `Be the sun Weverse`
+- `Boynextdoor weverse con`
+- `Card Makestar Haewon`
+- `Castle naver`
+- `Chiikawa Melon Bread Bourguereuse Dolls`
+- ... 외 519건
+
+### CAT-13 (578건)
+- `(27 sheets+bonus) IU binder, photo card batch`
+- `(35.5_225)로로피아나신발 썸머워크 펄그레이 로로피아나로퍼 스니커즈 _ 번개`
+- `(G) I-DLE's Dumdi Dumdi`
+- `(G) IDLE SUPER LADY`
+- `(G)I-DLE  ALBUM I LOVE Jewel`
+- `(G)I-DLE  Aksum`
+- `(G)I-DLE  I LOVE Jewel`
+- `(G)I-DLE Dumdi Dumdi`
+- `(G)I-DLE I feel`
+- `(G)I-DLE Super Lady`
+- `(G)I-DLE WORLD TOUR [iDOL] IN SEOUL [Blu-ray]`
+- `(G)I-DLE album`
+- `(G)I-DLE minini`
+- `(G)I-DLE movie`
+- `(G)I-DLE official Lightstick`
+- `(G)I-DLE plushie`
+- `(G)I-DLE 앨범`
+- `(G)I-dle I made`
+- `(G)I-dle bonus`
+- `(G)I-dle box`
+- `(G)I-dle signed`
+- `(G)i-dle minni`
+- `(G)i-dle minnie`
+- `(G)i-dle 싸인`
+- `(L) 컬럼비아`
+- `(LP Vinyl) PAUL KIM [Sincerely yours] 10th An`
+- `(LP 미개봉 한정반 당일배송) 코드쿤스트`
+- `(On sale until March 14) Cookie Run Kingdom C`
+- `(VHS) Hong Kong Movie`
+- `(W) 노스페이스 화이트 라벨 네오 퍼피 다운 자켓 라이트 핑크`
+- `(g)-idle i am`
+- `(g)I-DLE YUQI`
+- `(g)I-dle I trust`
+- `(g)i-dle 2025`
+- `(g)i-dle I never die`
+- `(g)i-dle i never die`
+- `(g)i-dle inter asia`
+- `(g)i-dle minnie`
+- `(g)i-dle seasons`
+- `(g)i-dle set photocards`
+- `(g)i-dle video call`
+- `(g)i-dle 시즌그리팅`
+- `(개별문의X) 러브라이브 뮤즈 미나미 코토리 굿즈 일괄`
+- `(구합니다)오징어게임 영희 참이슬 술게임 미개봉`
+- `(구해요) Byun Wooseok Griptalk (구해요) 변우석 그립톡`
+- `(구해요)지박소년 하나코군 키라키라토모 아크릴 무한매입`
+- `(대만판)전독시 스페셜 에디션`
+- `(무료배송)스톤아일랜드 남성 맨투맨 티셔츠`
+- `(무배) 진로 참이슬`
+- `(무배)(미개봉) 치즈인더트랩개정`
+- ... 외 508건
+
+### UNCLASSIFIED (64889건)
+- `sony rx1`
+- `stu office`
+- `수빈 손민수`
+- `주술회전 푸치누이`
+- `프리즘웍스 베스트`
+- `"Chon Ti"`
+- `"The north face" korea team`
+- `"리그 오브 레전드 티모`
+- `"아이즈원 온라인 콘서트`
+- `#DRCL midnight children`
+- `#tab s7`
+- `#감초맛 쿠키`
+- `#쿠키런 오븐브레이크`
+- `&TEAM First Howling harua`
+- `&TEAM K`
+- `&TEAM K KoGaKBBO`
+- `&TEAM album`
+- `&TEAM yukiakari music art`
+- `&team JO China doll JO 10cm`
+- `&team Nicholas ej jo`
+- `&team album`
+- `&team bracelet`
+- `&team broadcast photocard`
+- `&team dam`
+- `&team dmm`
+- `&team harua`
+- `&team photcard`
+- `&team seasons greetings`
+- `&team signed`
+- `&team yuma`
+- `'MAPS 사카구치 켄타로`
+- `'Til Tuesday ‎`
+- `+Purin Music Box`
+- `- 디깅타임+포스터3종+어바웃필름 일괄 판매`
+- `- 중고나라`
+- `-Gi-Oh Stardust Dragon`
+- `-YOU- enhypen`
+- `-가격내림-미니브 강안지 나오리 스티커 팔아요!`
+- `0.1 flaws and all`
+- `006 sticker`
+- `00s 나이키 빈티지 캠프캡 모자`
+- `03aw dior homme`
+- `04Z락스타 재고판매`
+- `079/073 ar pokemon`
+- `092 umbreon`
+- `0941 413`
+- `0941 N61257`
+- `1 Million`
+- `1 jacket spring`
+- `1 to 10`
+- ... 외 53421건
+
